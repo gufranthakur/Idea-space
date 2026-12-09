@@ -14,9 +14,7 @@ The project is mostly incomplete (and abandoned) but could be continued later. I
 - Developed and tested on : Windows 11, MacOS 26.4, Ubuntu 24
 
 ## Resources Used 
-The 2D assets used in the application were all designed by us. However most of the 3D models were downloaded from sketchfab. The credits and attributions will be added shortly.
-
-*(Note : because of LibGDX's notorious scene2D and skin system, I had to design every single UI component and used them as a png. Forgive me for that :)  )*
+The 2D assets used in the application were all designed by us. However most of the 3D models were downloaded from sketchfab and modified, as per their licenses had stated. These will only be used for demonstration purpose.
 
 ## To run the project
 (IntelliJ IDEA) 
@@ -33,10 +31,6 @@ The 2D assets used in the application were all designed by us. However most of t
 
 <img width="1469" height="843" alt="Screenshot 2026-05-13 at 3 14 20 PM" src="https://github.com/user-attachments/assets/79078e94-c417-41e4-84cc-4f588dfa6d1c" />
 <img width="1463" height="842" alt="Screenshot 2026-05-13 at 3 13 47 PM" src="https://github.com/user-attachments/assets/b2a8f903-1b0a-42f8-acd2-8e02e67ee630" />
-
-## Contributors 
-
-This was a group project, a special thank you to my group members *Hasan Ghawte* , *Ayesha Ansari* and *Iqra Choudhary* for developing the project
 
 
 
